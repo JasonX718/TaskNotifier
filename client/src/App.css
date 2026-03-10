@@ -1,0 +1,166 @@
+.app {
+  max-width: 580px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.app h1 {
+  margin: 0;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.sync-status {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.status-syncing { background: #eef; color: #55c; }
+.status-synced  { background: #efe; color: #292; }
+.status-offline { background: #fee; color: #a55; }
+.status-online  { background: #efe; color: #292; }
+.status-error   { background: #fee; color: #c33; }
+
+.error {
+  background: #fee;
+  color: #c00;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+.todo-form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.todo-form input {
+  flex: 1;
+  padding: 0.6rem 0.8rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: inherit;
+}
+
+.todo-form button {
+  padding: 0.6rem 1.4rem;
+  font-size: 1rem;
+  background: #646cff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.todo-form button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.stats {
+  text-align: right;
+  font-size: 0.85rem;
+  color: #888;
+  margin-bottom: 0.5rem;
+  min-height: 1.2em;
+}
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.75rem 0.5rem;
+  border-bottom: 1px solid #eee;
+}
+
+.todo-item.completed .todo-title {
+  text-decoration: line-through;
+  opacity: 0.5;
+}
+
+.todo-checkbox {
+  width: 1.3rem;
+  height: 1.3rem;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.todo-title {
+  flex: 1;
+  cursor: default;
+  word-break: break-word;
+}
+
+.todo-edit-input {
+  flex: 1;
+  padding: 0.3rem 0.5rem;
+  font-size: 1rem;
+  border: 1px solid #646cff;
+  border-radius: 4px;
+  font-family: inherit;
+}
+
+.todo-actions {
+  display: flex;
+  gap: 0.25rem;
+  flex-shrink: 0;
+}
+
+.btn-edit,
+.btn-delete {
+  background: none;
+  border: none;
+  font-size: 1.3rem;
+  cursor: pointer;
+  padding: 0.3rem 0.5rem;
+  border-radius: 4px;
+  opacity: 0.5;
+  transition: opacity 0.15s;
+}
+
+.btn-edit:hover,
+.btn-delete:hover {
+  opacity: 1;
+}
+
+.btn-delete:hover {
+  color: #e33;
+}
+
+.empty-state {
+  text-align: center;
+  color: #aaa;
+  padding: 2rem 0;
+}
+
+@media (prefers-color-scheme: dark) {
+  .todo-form input {
+    background: #1a1a1a;
+    border-color: #444;
+    color: #eee;
+  }
+
+  .todo-item {
+    border-bottom-color: #333;
+  }
+
+  .todo-edit-input {
+    background: #1a1a1a;
+    color: #eee;
+  }
+}
